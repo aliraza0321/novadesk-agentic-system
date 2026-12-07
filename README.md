@@ -2,7 +2,7 @@
 
 NovaDesk is a chat assistant for the employees of a fictional company (TechNova Corp). One chat box replaces searching documents and logging in to several systems. The assistant answers policy questions from internal documents, fetches live personal data from internal APIs, takes actions such as creating IT tickets, and combines several of these in one answer.
 
-**Live demo:** https://YOUR-APP-NAME.streamlit.app (access code available on request)
+**Live demo:** https://novadesk-agentic-system-dvifsokhstm69tpnxt3h2k.streamlit.app/
 
 ![Multi-step question with agent steps](assets/demo-multi-tool.png)
 
