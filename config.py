@@ -34,10 +34,6 @@ def _get(name: str, default: str = "") -> str:
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 LLM_MODEL = os.getenv("GROQ_MODEL")
 
-# ----- Demo protection -----
-APP_PASSWORD = _get("APP_PASSWORD")                    # empty = no access code
-MAX_USER_MESSAGES = int(_get("MAX_USER_MESSAGES", "25"))
-
 # ----- RAG settings -----
 DOCS_FOLDER = BASE_DIR / "data" / "docs"
 VECTORSTORE_FOLDER = BASE_DIR / "vectorstore"
