@@ -31,8 +31,8 @@ def _get(name: str, default: str = "") -> str:
 
 
 # ----- Secrets and model -----
-GROQ_API_KEY = _get("GROQ_API_KEY")
-LLM_MODEL = _get("GROQ_MODEL")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+LLM_MODEL = os.getenv("GROQ_MODEL")
 
 # ----- Demo protection -----
 APP_PASSWORD = _get("APP_PASSWORD")                    # empty = no access code
